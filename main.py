@@ -1,1 +1,2 @@
 print('tak')
+print('nie')
